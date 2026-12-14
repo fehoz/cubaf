@@ -1,0 +1,4 @@
+[project]
+name = "cubaf"
+version = "0.1.0"
+description = "cubaf: compact net utility for asn format (python)"
